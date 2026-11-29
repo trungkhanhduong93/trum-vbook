@@ -2,8 +2,8 @@
   "metadata": {
     "name": "LuotTruyen",
     "author": "tkd1793",
-    "version": 44,
-    "source": "https://luottruyen21.com",
+    "version": 45,
+    "source": "https://luottruyen22.com",
     "regexp": "luottruyen\\d*\\.com\\/truyen-tranh\\/[^\\/]+\\/?$",
     "description": "Lượt Truyện - Đọc truyện tranh online",
     "locale": "vi_VN",
