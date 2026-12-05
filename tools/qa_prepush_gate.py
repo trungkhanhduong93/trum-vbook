@@ -376,7 +376,7 @@ if __name__ == "__main__":
     
     plugins_to_check = [
         "goctruyentranh", "luottruyen", "luottruyennew", "toptruyen",
-        "zettruyen", "2ten", "truyenqq", "nettruyen",
+        "zettruyen", "truyenqq", "nettruyen",
         "doctruyen3q", "mimimoe", "tcomic",
         "minotruyen", "minomanga", "minohen", "vinahentai"
     ] if target == "all" else [target]

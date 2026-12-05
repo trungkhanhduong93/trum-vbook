@@ -7,7 +7,7 @@ function execute(input, page) {
     var path = input || "/manga";
     var sep = path.indexOf("?") >= 0 ? "&" : "?";
     var res = apiFetch(path + sep + "page=" + p);
-    if (!res || !res.ok) return Response.success([], null);
+    if (!res || !res.ok) return p === 1 ? Response.error(CF_MSG) : Response.success([], null);
 
     var items = [];
     var hasNext = false;

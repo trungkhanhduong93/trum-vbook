@@ -29,18 +29,6 @@
       "locale": "vi_VN"
     },
     {
-      "name": "2tenVN",
-      "author": "tkd1793",
-      "path": "https://raw.githubusercontent.com/trungkhanhduong93/trum-vbook/main/2ten/plugin.zip?v=8",
-      "version": 8,
-      "source": "https://www.2tenvn.com",
-      "regexp": "2tenvn\\.com\\/truyen-tranh\\/[^\\/]+\\/?$",
-      "icon": "https://raw.githubusercontent.com/trungkhanhduong93/trum-vbook/main/2ten/icon.png",
-      "description": "2tenVN - Kho truyện tranh online",
-      "type": "comic",
-      "locale": "vi_VN"
-    },
-    {
       "name": "LuotTruyen",
       "author": "tkd1793",
       "path": "https://raw.githubusercontent.com/trungkhanhduong93/trum-vbook/main/luottruyen/plugin.zip?v=45",
@@ -116,8 +104,8 @@
     {
       "name": "Mimimoe",
       "author": "tkd1793",
-      "path": "https://raw.githubusercontent.com/trungkhanhduong93/trum-vbook/main/mimimoe/plugin.zip?v=14",
-      "version": 14,
+      "path": "https://raw.githubusercontent.com/trungkhanhduong93/trum-vbook/main/mimimoe/plugin.zip?v=15",
+      "version": 15,
       "source": "https://mimihentai.moe",
       "regexp": "(www\\.)?(mimimoe|mimihentai)\\.moe\\/manga\\/[0-9]+\\/?$",
       "icon": "https://raw.githubusercontent.com/trungkhanhduong93/trum-vbook/main/mimimoe/icon.png",

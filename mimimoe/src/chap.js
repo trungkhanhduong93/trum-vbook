@@ -6,7 +6,7 @@ function execute(url) {
 
     var res = apiFetch("/chapters/" + chapId);
     if (!res || !res.ok) {
-        return Response.error("Không tải được chương: " + (res ? res.status : "null"));
+        return Response.error(CF_MSG);
     }
 
     var data;

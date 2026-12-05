@@ -5,7 +5,7 @@ function execute(url) {
     if (!id) return Response.error("URL truyện không hợp lệ");
 
     var res = apiFetch("/manga/" + id);
-    if (!res || !res.ok) return Response.error("Không tải được trang truyện");
+    if (!res || !res.ok) return Response.error(CF_MSG);
 
     var data;
     try {
